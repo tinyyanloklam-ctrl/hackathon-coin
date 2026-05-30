@@ -1,0 +1,51 @@
+OLED.init(128, 64)
+OLED.drawLoading(0)
+basic.pause(1000)
+OLED.drawLoading(10)
+basic.pause(1000)
+OLED.drawLoading(20)
+basic.pause(1000)
+OLED.drawLoading(30)
+basic.pause(1000)
+OLED.drawLoading(40)
+basic.pause(1000)
+OLED.drawLoading(50)
+basic.pause(1000)
+OLED.drawLoading(60)
+basic.pause(1000)
+OLED.drawLoading(70)
+basic.pause(1000)
+OLED.drawLoading(80)
+basic.pause(1000)
+OLED.drawLoading(90)
+basic.pause(1000)
+OLED.drawLoading(100)
+basic.pause(1000)
+OLED.clear()
+for (let index = 0; index < 5; index++) {
+   OLED.clear()
+   OLED.writeStringNewLine("HI (your child's name)")
+   basic.pause(1000)
+   OLED.clear()
+   OLED.writeStringNewLine("Please take out  the trash")
+   OLED.writeStringNewLine("wash dishes")
+   OLED.writeStringNewLine("credits: 1")
+   basic.pause(1000)
+   OLED.newLine()
+   OLED.drawLine(
+   0,
+   20,
+   20,
+   20
+   )
+   OLED.writeString("HELLO!!! I am now ur companion for now! remeber to do your task to feed me:)")
+   basic.pause(2000)
+   OLED.clear()
+   OLED.drawCircle(32, 20, 10)
+   OLED.drawCircle(96, 20, 10)
+   OLED.drawCircle(64, 40, 10)
+   basic.pause(5000)
+}
+basic.forever(function () {
+  
+})
